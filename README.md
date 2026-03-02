@@ -10,9 +10,7 @@
 
 ###
 
-<p align="left">✨ Escrevendo códigos que às vezes funcionam desde 2023
-💡 No momento explorando React
-🚀 Objetivo atual: Conseguir mais experiência no mercado atual.</p>
+<p align="left">✨ Escrevendo códigos que às vezes funcionam desde 2023 <br>💡 No momento explorando React <br> 🚀 Objetivo atual: Conseguir mais experiência no mercado atual.</p>
 
 ###
 
